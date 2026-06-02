@@ -1,0 +1,18 @@
+export const loginStyles = {
+  page:       "min-h-screen flex bg-white",
+  leftPanel:  "hidden lg:flex flex-1 flex-col justify-between bg-brand-50 border-r border-surface-border p-12",
+  leftTop:    "flex flex-col gap-4",
+  leftQuote:  "text-2xl font-display font-bold text-text-primary leading-snug max-w-xs",
+  leftSub:    "text-sm text-text-secondary leading-relaxed max-w-xs",
+  leftPills:  "flex flex-wrap gap-2 mt-4",
+  pill:       "rounded-full bg-white border border-surface-border px-3 py-1 text-xs font-semibold text-text-secondary",
+  rightPanel: "flex flex-1 flex-col items-center justify-center px-6 py-12",
+  formWrap:   "w-full max-w-sm flex flex-col gap-7 animate-fade-up",
+  heading:    "font-display text-2xl font-extrabold text-text-primary tracking-tight",
+  sub:        "text-sm text-text-secondary mt-1 leading-relaxed",
+  form:       "flex flex-col gap-4",
+  divider:    "w-8 h-[3px] rounded-full bg-brand",
+  errBox:     "rounded-xl border border-error/30 bg-error-light px-4 py-3 text-sm text-error flex items-center gap-2",
+  linkRow:    "text-sm text-text-secondary text-center",
+  link:       "font-semibold text-brand hover:underline underline-offset-2 cursor-pointer bg-transparent border-none font-body text-sm",
+} as const;

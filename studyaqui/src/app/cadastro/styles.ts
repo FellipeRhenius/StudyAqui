@@ -1,0 +1,17 @@
+export const cadastroStyles = {
+  page:      "min-h-screen flex items-center justify-center bg-surface px-4 py-12",
+  card:      "w-full max-w-md animate-fade-up",
+  inner:     "flex flex-col gap-6 p-8",
+  topRow:    "flex items-center gap-3",
+  backBtn:   "flex h-8 w-8 items-center justify-center rounded-lg border border-surface-border bg-white text-text-muted hover:text-text-primary hover:bg-surface-hover transition-all",
+  divider:   "w-8 h-[3px] rounded-full bg-brand",
+  heading:   "font-display text-2xl font-extrabold tracking-tight text-text-primary",
+  sub:       "text-sm text-text-secondary leading-relaxed",
+  form:      "flex flex-col gap-4",
+  success:   "rounded-xl border border-success/30 bg-success-light px-4 py-3 text-sm text-green-700 flex items-center gap-2",
+  linkRow:   "text-sm text-text-secondary text-center",
+  link:      "font-semibold text-brand hover:underline underline-offset-2 cursor-pointer bg-transparent border-none font-body text-sm",
+  steps:     "flex items-center gap-1.5",
+  dot:       "h-1.5 w-1.5 rounded-full bg-surface-border transition-all duration-300",
+  dotActive: "w-5 rounded-full bg-brand",
+} as const;

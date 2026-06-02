@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply bg-surface text-text-primary;
+    font-family: "Nunito", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    @apply font-bold text-text-primary;
+  }
+
+  code, pre {
+    font-family: "JetBrains Mono", monospace;
+  }
+
+  input, button {
+    font-family: "Nunito", sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display { font-family: "Plus Jakarta Sans", sans-serif; }
+  .font-mono    { font-family: "JetBrains Mono", monospace; }
+
+  /* Scrollbar sutil */
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply rounded-full bg-surface-border; }
+}
